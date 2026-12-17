@@ -1,0 +1,43 @@
+.projects { position: relative; overflow: hidden; background: var(--bg-deep); padding: 36px 20px 73px; }
+.projects__glow { position: absolute; top: 0; left: 50%; width: 1113px; max-width: none; height: 1112px; transform: translateX(-50%); pointer-events: none; }
+.projects__inner { position: relative; max-width: 1200px; margin: 0 auto; }
+.projects__head { max-width: 781px; margin: 0 auto 28px; display: flex; flex-direction: column; gap: 4px; align-items: center; }
+.projects__head .section-sub { max-width: 640px; }
+.projects__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 580px)); justify-content: space-between; gap: 24px 40px; }
+
+.pcard { background: #191022; border: 1px solid #241735; border-radius: 12px; box-shadow: 0 15px 40px #6f36d73d, 0 3px 8px #00000075; transition: transform .35s ease, box-shadow .35s ease; }
+.pcard.is-visible:hover { transform: translateY(-8px); box-shadow: 0 24px 54px #6f36d766, 0 3px 8px #00000075; }
+.pcard__link { display: flex; flex-direction: column; gap: 19px; padding: 30px 32px 10px; min-height: 445px; }
+
+.art { position: relative; width: 100%; max-width: 514px; margin: 0 auto; overflow: hidden; border-radius: 12px; }
+.art__stage { position: absolute; left: 0; top: 0; transform-origin: top left; overflow: hidden; border-radius: 12px; }
+.art__stage--chit { background: linear-gradient(135deg, #0050ff, #6b34b7); background: radial-gradient(ellipse 330px 190px at 50% 50%, #0050ff 0, #3542db 46%, #6b34b7 100%); }
+.art__stage--home { background: radial-gradient(ellipse 349px 200px at 50% 50%, #6e5eff 33%, #5449eb 50%, #3a34d8 67%, #201ec4 83%, #1313bb 92%, #0609b1 100%); }
+.art__stage--finance { background: radial-gradient(ellipse 591px 338px at 50% 50%, #8552ff 29%, #a35cc3 47%, #c26586 65%, #d16a68 74%, #e06f4a 82%, #f0732c 91%, #ff780d 100%); }
+.art__stage--dashboard { background: radial-gradient(ellipse 522px 299px at 50% 50%, #8552ff 29%, #a35cc3 47%, #c26586 65%, #d16a68 74%, #e06f4a 82%, #f0732c 91%, #ff780d 100%); }
+.rot { position: absolute; display: flex; align-items: center; justify-content: center; }
+.rot__img { position: relative; flex: none; }
+.rot__img img { max-width: none; }
+.rot__img .fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.rot__img:has(img[style]) { overflow: hidden; }
+.pixels { position: absolute; left: 38px; top: 33px; display: flex; align-items: center; }
+.pixels img { flex: none; max-width: none; object-fit: cover; }
+.dither { position: absolute; left: -232px; top: -251px; width: 806px; height: 599px;
+  background: radial-gradient(rgba(255, 255, 255, .55) 1px, transparent 1.3px) 0 0 / 4px 4px, linear-gradient(to bottom, #c4eef0 11%, #81d2d7); }
+.dash { position: absolute; left: 27px; top: 25px; width: 457px; height: 325px; max-width: none; object-fit: cover; }
+
+.pcard__meta { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 12px; }
+.pcard__meta > div { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.pcard__chip { display: inline-flex; align-items: center; height: 37px; padding: 2.7px 10.9px; border: 1.36px solid #3d3c72; border-radius: 6.8px; font: 400 16px/16px var(--font-inter); color: #b1acfe; white-space: nowrap; }
+.pcard h3 { font: 600 15.516px/19px var(--font-inter); color: var(--text); }
+.pcard__go { display: grid; place-items: center; flex: none; width: 59.2px; height: 59.2px; border-radius: 29.9px; background: linear-gradient(129.29deg, #804be933, #0e0b3133); transition: background .3s, transform .3s; }
+.pcard__go > span { position: relative; width: 20.4px; height: 20.4px; }
+.pcard__go img { position: absolute; inset: -8.76% -8.78% -8.8% -8.78%; width: 117.6%; height: 117.6%; max-width: none; }
+.pcard__link:hover .pcard__go { background: linear-gradient(129.29deg, #804be9, #0e0b31); transform: rotate(-45deg); }
+
+@media (max-width: 1240px) { .projects__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
+@media (max-width: 900px) { .projects__grid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) {
+  .pcard__link { padding: 20px 16px 4px; min-height: 0; }
+  .pcard__go { width: 48px; height: 48px; }
+}
