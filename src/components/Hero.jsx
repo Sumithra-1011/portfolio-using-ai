@@ -22,10 +22,10 @@ export default function Hero() {
           <div className="hero__actions">
             <a href="#projects" className="btn-grad hero__work">View My Work →</a>
             <div className="hero__socials">
-              <a className="hero__circle" href={LINKS.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <a className="hero__circle" href={LINKS.linkedin} rel="noreferrer" aria-label="LinkedIn">
                 <img src={A.linkedin} alt="" width="24" height="24" />
               </a>
-              <a className="hero__circle" href={LINKS.behance} target="_blank" rel="noreferrer" aria-label="Behance">
+              <a className="hero__circle" href={LINKS.behance} rel="noreferrer" aria-label="Behance">
                 <img src={A.behance} alt="" width="24" height="24" />
               </a>
             </div>

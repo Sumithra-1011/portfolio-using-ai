@@ -11,9 +11,9 @@ export default function Footer() {
         <div className="footer__left">
           <p className="footer__muted">Quick Links</p>
           <div className="footer__social">
-            <a href={LINKS.linkedin} target="_blank" rel="noreferrer"><img src={A.linkedin} alt="" width="24" height="24" />Linkedin</a>
+            <a href={LINKS.linkedin} rel="noreferrer"><img src={A.linkedin} alt="" width="24" height="24" />Linkedin</a>
             <Divider />
-            <a href={LINKS.behance} target="_blank" rel="noreferrer"><img src={A.behance} alt="" width="24" height="24" />Behance</a>
+            <a href={LINKS.behance} rel="noreferrer"><img src={A.behance} alt="" width="24" height="24" />Behance</a>
             <Divider />
             <a href={LINKS.cv} download><img src={A.downloadSm} alt="" width="20" height="20" />Download Cv</a>
           </div>

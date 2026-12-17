@@ -10,7 +10,7 @@ export const NAV_LINKS = [
 ];
 
 // TODO: add your real profile URLs / CV file (put the PDF in /public and set cv to e.g. '/Kowsalya-CV.pdf').
-export const LINKS = { linkedin: '#', behance: '#', cv: '/cv.pdf' };
+export const LINKS = { linkedin: 'https://www.linkedin.com/in/kowsalya-uiux/', behance: 'https://www.behance.net/kowsalyar2', cv: '/Kowsalya-CV.pdf' };
 
 export const CONTACT = { email: 'kowsalyauiux27@gmail.com', phone: '+91 9344367091', location: 'Coimbatore' };
 
